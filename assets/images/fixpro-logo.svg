@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="FixPro">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1687f8"/>
+      <stop offset="1" stop-color="#0757c5"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#blue)"/>
+  <path d="M23 8h15L26 20h10L17 41l4-16H11z" fill="#fff"/>
+</svg>
